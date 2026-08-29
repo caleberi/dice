@@ -1,6 +1,6 @@
 module github.com/dicedb/dice
 
-go 1.21
+go 1.25.0
 
 require gotest.tools/v3 v3.5.1
 
@@ -24,7 +24,7 @@ require (
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
 	golang.org/x/arch v0.0.0-20210923205945-b76863e36670 // indirect
 	golang.org/x/exp v0.0.0-20231006140011-7918f672742d // indirect
-	golang.org/x/sys v0.22.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
 )
 
 require (
@@ -34,5 +34,5 @@ require (
 	github.com/ohler55/ojg v1.23.0
 	github.com/twmb/murmur3 v1.1.8
 	github.com/xwb1989/sqlparser v0.0.0-20180606152119-120387863bf2
-	golang.org/x/crypto v0.25.0
+	golang.org/x/crypto v0.52.0
 )
